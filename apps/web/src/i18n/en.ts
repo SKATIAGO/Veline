@@ -1027,7 +1027,7 @@ export const en: Record<keyof typeof es, string> = {
 
   // ── Home ──────────────────────────────────────────────────
   'home.eslogan': 'Where every appointment finds its place',
-  'home.esloganNegocio': 'Run your business the easy way',
+  'home.esloganNegocio': 'Your business, your bookings, all made easier',
   'home.entradilla':
     'Veline handles the bookings, the reminders and the numbers so you can get on with the work. No technical know-how, no commission on bookings.',
   'home.preBadge': 'Pre-launch · Free',
@@ -1098,7 +1098,7 @@ export const en: Record<keyof typeof es, string> = {
   'home.verPlanes': 'See plans and pricing',
 
   // The browser tab and what shows up in Google.
-  'meta.titulo': 'Veline — Run your business the easy way',
+  'meta.titulo': 'Veline — Your business, your bookings, all made easier',
   'meta.descripcion':
     'Round-the-clock bookings, automatic reminders and one place for customers, staff and figures. No technical know-how, no commission on bookings.',
 
