@@ -1026,7 +1026,7 @@ export const es = {
 
   // ── Portada ───────────────────────────────────────────────
   'home.eslogan': 'Donde cada cita encuentra su lugar',
-  'home.esloganNegocio': 'Tu negocio, tus reservas, todo más fácil',
+  'home.esloganNegocio': 'Tu negocio merece una agenda que trabaje contigo',
   'home.entradilla':
     'Veline se encarga de las citas, los recordatorios y las estadísticas para que tú te dediques a atender. Sin conocimientos técnicos y sin comisiones por reserva.',
   'home.preBadge': 'Pre-lanzamiento · Gratis',
@@ -1098,7 +1098,7 @@ export const es = {
   'home.verPlanes': 'Ver planes y precios',
 
   // La pestaña del navegador y lo que sale en Google.
-  'meta.titulo': 'Veline — Tu negocio, tus reservas, todo más fácil',
+  'meta.titulo': 'Veline — Tu negocio merece una agenda que trabaje contigo',
   'meta.descripcion':
     'Reservas 24/7, recordatorios automáticos y gestión de clientes, empleados y métricas para tu negocio. Sin conocimientos técnicos y sin comisiones por reserva.',
 
