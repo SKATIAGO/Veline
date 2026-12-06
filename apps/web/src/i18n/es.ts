@@ -1028,7 +1028,7 @@ export const es = {
   'home.eslogan': 'Donde cada cita encuentra su lugar',
   'home.esloganNegocio': 'Tu negocio merece una agenda que trabaje contigo',
   'home.entradilla':
-    'Gestiona tus reservas, clientes y recordatorios desde un solo lugar. Una forma más sencilla de organización para tu negocio de belleza.',
+    'Gestiona tus reservas, clientes y recordatorios desde un solo lugar. Una forma más sencilla de organizar tu negocio de belleza.',
   'home.preBadge': 'Pre-lanzamiento · Gratis',
   'home.preIntro':
     'Tu próxima herramienta favorita empieza aquí. Estamos en pre-lanzamiento: úsala gratis, con 200 mensajes al mes incluidos, y cuéntanos qué mejorarías.',

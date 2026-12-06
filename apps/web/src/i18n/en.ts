@@ -1029,7 +1029,7 @@ export const en: Record<keyof typeof es, string> = {
   'home.eslogan': 'Where every appointment finds its place',
   'home.esloganNegocio': 'Your business deserves a calendar that works with you',
   'home.entradilla':
-    'Manage your bookings, clients and reminders from one place. A simpler way to stay organised, made for your beauty business.',
+    'Manage your bookings, clients and reminders from one place. A simpler way to organise your beauty business.',
   'home.preBadge': 'Pre-launch · Free',
   'home.preIntro':
     'Your next favourite tool starts here. We are in pre-launch: use it for free, with 200 messages a month included, and tell us what you would improve.',
