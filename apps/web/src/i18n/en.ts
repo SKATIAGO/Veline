@@ -1034,7 +1034,7 @@ export const en: Record<keyof typeof es, string> = {
   'home.preIntro':
     'Your next favourite tool starts here. We are in pre-launch: use it for free, with 200 messages a month included, and tell us what you would improve.',
   'home.verPanel': 'See the dashboard',
-  'home.pruebaDias': 'Free during the pre-launch · 200 messages a month included',
+  'home.pruebaDias': 'Free pre-launch · 200 messages a month included',
   'home.videoAlt': 'A preview of the Veline dashboard',
 
   // Highlights
@@ -2083,7 +2083,7 @@ export const en: Record<keyof typeof es, string> = {
   'agenda.verDia': 'See the day',
   'agenda.hoyNada': 'No appointments today',
   'agenda.hoyNadaPista': 'Add one or wait for bookings to come in.',
-  'home.empezarGratis': 'Join the pre-launch',
+  'home.empezarGratis': 'Try Veline for free',
   'home.verComoFunciona': 'See how it works',
   'home.tresCosas': 'Three things that change from day one',
   'home.precioBoton': 'See the launch pricing',

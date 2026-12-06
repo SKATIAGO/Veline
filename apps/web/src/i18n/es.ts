@@ -1033,7 +1033,7 @@ export const es = {
   'home.preIntro':
     'Tu próxima herramienta favorita empieza aquí. Estamos en pre-lanzamiento: úsala gratis, con 200 mensajes al mes incluidos, y cuéntanos qué mejorarías.',
   'home.verPanel': 'Ver el panel',
-  'home.pruebaDias': 'Gratis durante el pre-lanzamiento · 200 mensajes al mes incluidos',
+  'home.pruebaDias': 'Prelanzamiento gratuito · 200 mensajes al mes incluidos',
   'home.videoAlt': 'Vista previa del panel de Veline',
 
   // Destacados
@@ -2079,7 +2079,7 @@ export const es = {
   'agenda.verDia': 'Ver el día',
   'agenda.hoyNada': 'Hoy no hay citas',
   'agenda.hoyNadaPista': 'Apunta una o espera a que reserven.',
-  'home.empezarGratis': 'Unirme al pre-lanzamiento',
+  'home.empezarGratis': 'Prueba Veline gratis',
   'home.verComoFunciona': 'Ver cómo funciona',
   'home.tresCosas': 'Tres cosas que cambian desde el primer día',
   'home.precioBoton': 'Ver los precios del lanzamiento',
