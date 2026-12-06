@@ -1028,7 +1028,7 @@ export const es = {
   'home.eslogan': 'Donde cada cita encuentra su lugar',
   'home.esloganNegocio': 'Tu negocio merece una agenda que trabaje contigo',
   'home.entradilla':
-    'Veline se encarga de las citas, los recordatorios y las estadísticas para que tú te dediques a atender. Sin conocimientos técnicos y sin comisiones por reserva.',
+    'Gestiona tus reservas, clientes y recordatorios desde un solo lugar. Una forma más sencilla de organización para tu negocio de belleza.',
   'home.preBadge': 'Pre-lanzamiento · Gratis',
   'home.preIntro':
     'Tu próxima herramienta favorita empieza aquí. Estamos en pre-lanzamiento: úsala gratis, con 200 mensajes al mes incluidos, y cuéntanos qué mejorarías.',
