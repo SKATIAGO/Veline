@@ -125,7 +125,7 @@ export function Login() {
             partes={{
               alta: (
                 <Link to="/alta" className="font-semibold text-brand-text">
-                  {t('alta.titulo')}
+                  {t('acc.altaEnlace')}
                 </Link>
               ),
               correo: (

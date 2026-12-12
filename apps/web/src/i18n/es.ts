@@ -809,6 +809,7 @@ export const es = {
   'acc.entrar': 'Iniciar sesión',
   'acc.noSePudoEntrar': 'No se ha podido iniciar sesión. Prueba de nuevo.',
   'acc.olvidaste': '¿Olvidaste la contraseña?',
+  'acc.altaEnlace': 'Da de alta tu negocio',
   'acc.sinCuenta': '¿Aún no tienes cuenta? {alta} o escríbenos a {correo}',
 
   'acc.revisaCorreo': 'Revisa tu correo',
@@ -845,7 +846,7 @@ export const es = {
   'acc.irAEntrar': 'Ir a entrar',
 
   // ── Alta de un negocio ────────────────────────────────────
-  'alta.titulo': 'Da de alta tu negocio',
+  'alta.titulo': 'Empecemos a organizar tu negocio',
   'alta.subtitulo':
     'Gratis durante el pre-lanzamiento, con 200 mensajes al mes incluidos. Se tarda un minuto.',
   'alta.nombreNegocio': 'Nombre del negocio',

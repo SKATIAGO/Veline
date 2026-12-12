@@ -809,6 +809,7 @@ export const en: Record<keyof typeof es, string> = {
   'acc.entrar': 'Log in',
   'acc.noSePudoEntrar': 'Couldn’t log you in. Try again.',
   'acc.olvidaste': 'Forgotten your password?',
+  'acc.altaEnlace': 'List your business',
   'acc.sinCuenta': 'No account yet? {alta} or write to us at {correo}',
 
   'acc.revisaCorreo': 'Check your email',
@@ -846,7 +847,7 @@ export const en: Record<keyof typeof es, string> = {
   'acc.irAEntrar': 'Go and log in',
 
   // ── Signing a business up ─────────────────────────────────
-  'alta.titulo': 'List your business',
+  'alta.titulo': 'Let’s start organising your business',
   'alta.subtitulo':
     'Free during the pre-launch, with 200 messages a month included. Takes a minute.',
   'alta.nombreNegocio': 'Business name',
