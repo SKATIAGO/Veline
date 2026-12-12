@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { CATEGORIES } from '@veline/shared'
 import { ButtonLink } from '../components/ui'
 import { Reveal } from '../components/Reveal'
@@ -5,6 +6,7 @@ import { DoorMotif, Filete, Glow, SectorMarquee } from '../components/Ornaments'
 import { DESTACADOS, ESLOGAN, ESLOGAN_NEGOCIO } from '../content/negocio'
 import { PRUEBA_DIAS } from '../content/precios'
 import { useIdioma, type Clave } from '../i18n/idioma'
+import { medir } from '../lib/medir'
 
 /**
  * La portada, en cinco cosas: qué es (con el vídeo del panel), tres
@@ -77,6 +79,23 @@ const ICONOS = [
 export function Landing() {
   const { t, idioma } = useIdioma()
 
+  useEffect(() => {
+    medir('portada')
+    const seccion = document.getElementById('como-funciona')
+    if (!seccion || !('IntersectionObserver' in window)) return
+    const ojo = new IntersectionObserver(
+      (entradas) => {
+        if (entradas.some((e) => e.isIntersecting)) {
+          medir('como_funciona')
+          ojo.disconnect()
+        }
+      },
+      { threshold: 0.15 },
+    )
+    ojo.observe(seccion)
+    return () => ojo.disconnect()
+  }, [])
+
   return (
     <>
       {/* HERO */}
@@ -120,7 +139,13 @@ export function Landing() {
               className="rise flex flex-wrap items-center gap-3"
               style={{ animationDelay: '240ms' }}
             >
-              <ButtonLink to="/alta" variant="accent" size="lg" className="sheen">
+              <ButtonLink
+                to="/alta"
+                variant="accent"
+                size="lg"
+                className="sheen"
+                onClick={() => medir('boton_prueba')}
+              >
                 {t('home.empezarGratis', { n: PRUEBA_DIAS })}
               </ButtonLink>
               <a

@@ -179,6 +179,7 @@ export function ButtonLink({
   className,
   to,
   href,
+  onClick,
   children,
 }: {
   variant?: ButtonVariant
@@ -187,20 +188,21 @@ export function ButtonLink({
   className?: string
   to?: string
   href?: string
+  onClick?: () => void
   children: ReactNode
 }) {
   const clase = cx(buttonClass(variant, size, block), className)
 
   if (href) {
     return (
-      <a href={href} className={clase}>
+      <a href={href} className={clase} onClick={onClick}>
         {children}
       </a>
     )
   }
 
   return (
-    <Link to={to ?? '/'} className={clase}>
+    <Link to={to ?? '/'} className={clase} onClick={onClick}>
       {children}
     </Link>
   )

@@ -815,3 +815,17 @@ model FichajeCorreccion {
 
   @@index([fichajeId, en])
 }
+
+/// Un paso de una visita a la web (abrir la portada, pulsar el botón, entrar
+/// al alta...). Anónimo a propósito: ni IP, ni navegador, ni identificador de
+/// persona. Solo qué paso, de dónde llegó (red social, Google...) y si era
+/// móvil u ordenador. Sirve para ver en qué punto se queda la gente.
+model EventoWeb {
+  id          String   @id @default(cuid())
+  createdAt   DateTime @default(now())
+  tipo        String
+  origen      String
+  dispositivo String
+
+  @@index([createdAt, tipo])
+}

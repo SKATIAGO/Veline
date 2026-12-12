@@ -26,6 +26,29 @@ export const SOCIAL = {
   facebook: { user: 'somosveline', url: 'https://facebook.com/somosveline' },
 } as const
 
+/* ── Visitas a la web ───────────────────────────────────────
+ * Un contador anónimo de los pasos que da quien visita Veline: sin cookies,
+ * sin IP, sin identificador de persona. Los tres listados viven aquí porque
+ * los comparten el navegador (que los manda), el servidor (que los valida) y
+ * la pantalla de administración (que los cuenta), y tienen que coincidir. */
+export const EVENTOS_WEB = [
+  'portada',
+  'como_funciona',
+  'boton_prueba',
+  'precios_vista',
+  'buscar_vista',
+  'alta_vista',
+  'alta_donde',
+  'alta_cuenta',
+  'alta_resumen',
+  'alta_enviada',
+] as const
+export type EventoWeb = (typeof EVENTOS_WEB)[number]
+export const ORIGENES_WEB = ['instagram', 'facebook', 'google', 'directo', 'otro'] as const
+export type OrigenWeb = (typeof ORIGENES_WEB)[number]
+export const DISPOSITIVOS_WEB = ['movil', 'ordenador'] as const
+export type DispositivoWeb = (typeof DISPOSITIVOS_WEB)[number]
+
 /* ── Planes y cuotas ────────────────────────────────────────
  * Los números viven aquí y no en la página de precios porque los usan tres
  * sitios: lo que se le enseña al visitante, lo que se le cobra al negocio y

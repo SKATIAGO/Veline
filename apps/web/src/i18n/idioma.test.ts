@@ -80,6 +80,10 @@ describe('diccionarios', () => {
       'galeria.extra',
       /* Abreviatura de minutos: «min» en los dos idiomas. */
       'comun.min',
+      /* Nombres de redes sociales: se escriben igual. */
+      'vis.o_instagram',
+      'vis.o_facebook',
+      'vis.o_google',
     ]
 
     const sospechosas = claves.filter(

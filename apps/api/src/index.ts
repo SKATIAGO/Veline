@@ -8,6 +8,7 @@ import { describeSmsConfig } from './mail/acumbamail.js'
 import { arrancarRecordatorios } from './recordatorios.js'
 import { adminRoutes } from './routes/admin.js'
 import { auditRoutes } from './routes/audit.js'
+import { eventosRoutes } from './routes/eventos.js'
 import { fichajeRoutes } from './routes/fichajes.js'
 import { localesRoutes } from './routes/locales.js'
 import { authRoutes } from './routes/auth.js'
@@ -101,6 +102,7 @@ await app.register(adminRoutes)
 await app.register(fichajeRoutes)
 await app.register(localesRoutes)
 await app.register(auditRoutes)
+await app.register(eventosRoutes)
 
 app.setErrorHandler((error, req, reply) => {
   const err = error as Error & { statusCode?: number }

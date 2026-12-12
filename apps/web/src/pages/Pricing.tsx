@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { CONTACT_EMAIL, PLAN_INFO, formatPrice, planLabel } from '@veline/shared'
 import { ButtonLink, Card, Eyebrow, cx } from '../components/ui'
 import { Reveal } from '../components/Reveal'
 import { DoorMotif, Filete, Glow } from '../components/Ornaments'
 import { Texto, useIdioma, type Clave } from '../i18n/idioma'
 import { FAQ, INCLUIDO, PLANES, PRUEBA_DIAS } from '../content/precios'
+import { medir } from '../lib/medir'
 
 /**
  * Precios, en el orden en que se decide: primero cuánto te costaría a ti
@@ -152,6 +153,7 @@ function Calculadora() {
 
 export function Pricing() {
   const { t, idioma } = useIdioma()
+  useEffect(() => medir('precios_vista'), [])
 
   return (
     <div className="relative mx-auto max-w-[1440px] overflow-x-clip px-6 py-16 lg:px-16">

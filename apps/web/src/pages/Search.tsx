@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
 import { CATEGORIES } from '@veline/shared'
@@ -7,6 +7,7 @@ import { Button, Card, Chip, EmptyState, Skeleton } from '../components/ui'
 import { BusinessCard } from '../components/BusinessCard'
 import { Reveal } from '../components/Reveal'
 import { useIdioma } from '../i18n/idioma'
+import { medir } from '../lib/medir'
 
 /** Misma silueta que una tarjeta real, para que la carga no dé un salto. */
 function CardSkeleton() {
@@ -28,6 +29,7 @@ function CardSkeleton() {
 
 export function Search() {
   const { t, idioma } = useIdioma()
+  useEffect(() => medir('buscar_vista'), [])
   const [params, setParams] = useSearchParams()
   const q = params.get('q') ?? ''
   const city = params.get('donde') ?? ''

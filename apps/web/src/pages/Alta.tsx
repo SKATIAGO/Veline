@@ -9,6 +9,7 @@ import { DoorMotif, Glow } from '../components/Ornaments'
 import { PRUEBA_DIAS } from '../content/precios'
 import { SelectorIdioma } from '../components/SelectorIdioma'
 import { Texto, useIdioma } from '../i18n/idioma'
+import { medir } from '../lib/medir'
 
 /**
  * Alta de un negocio por su cuenta, paso a paso.
@@ -81,10 +82,19 @@ export function Alta() {
     guardarBorrador(form)
   }, [form])
 
+  useEffect(() => {
+    medir('alta_vista')
+  }, [])
+  useEffect(() => {
+    const evento = ['alta_vista', 'alta_donde', 'alta_cuenta', 'alta_resumen'] as const
+    medir(evento[paso] ?? 'alta_resumen')
+  }, [paso])
+
   const alta = useMutation({
     mutationFn: () => api.signup({ ...form, telefono: form.telefono.trim() || undefined }),
     onSuccess: (r) => {
       borrarBorrador()
+      medir('alta_enviada')
       setHecho({ correoEnviado: r.correoEnviado })
     },
   })

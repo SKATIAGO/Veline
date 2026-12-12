@@ -11,6 +11,7 @@ import { BookingExtras } from './pages/BookingExtras'
 import { BookingDate } from './pages/BookingDate'
 import { BookingConfirm } from './pages/BookingConfirm'
 import { BookingDone } from './pages/BookingDone'
+import { PanelVisitas } from './pages/panel/PanelVisitas'
 import { BookingReschedule } from './pages/BookingReschedule'
 import { EmptyState, Spinner } from './components/ui'
 import { ScrollToTop } from './components/ScrollToTop'
@@ -122,6 +123,7 @@ function AppRoutes() {
           <Route path="usuarios" element={<PanelAdminUsers />} />
           <Route path="cobros" element={<PanelCobros />} />
           <Route path="actividad" element={<PanelActividad />} />
+          <Route path="visitas" element={<PanelVisitas />} />
           <Route path="cuenta" element={<PanelCuenta />} />
           <Route path="*" element={<PanelNoExiste />} />
         </Route>

@@ -77,6 +77,12 @@ export const DATOS = [
     para: 'leg.registroPara',
     cuanto: 'leg.registroCuanto',
   },
+  {
+    quien: 'leg.visitaQuien',
+    que: 'leg.visitaQue',
+    para: 'leg.visitaPara',
+    cuanto: 'leg.visitaCuanto',
+  },
 ] as const satisfies readonly { quien: Clave; que: Clave; para: Clave; cuanto: Clave }[]
 
 /** Con quién se comparten los datos, y para qué exactamente. */

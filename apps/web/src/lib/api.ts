@@ -601,6 +601,9 @@ export const api = {
   /** Qué sale de verdad del servidor: correo y SMS. */
   adminEnvios: () => request<EstadoEnvios>('/admin/envios'),
 
+  /** Los pasos que da la gente en la web, contados sin saber quién es. */
+  adminVisitas: (dias: number) => request<Visitas>(`/admin/visitas${qs({ dias })}`),
+
   adminBusinesses: () => request<AdminBusiness[]>('/admin/businesses'),
 
   approveBusiness: (id: string) =>
@@ -1024,6 +1027,14 @@ export interface CanalEnvio {
   activo: boolean
   /** La misma línea que el servidor escribe al arrancar. */
   texto: string
+}
+
+export interface Visitas {
+  dias: number
+  totales: Record<string, number>
+  porDia: { fecha: string; n: Record<string, number> }[]
+  portadaOrigen: Record<string, number>
+  portadaDispositivo: Record<string, number>
 }
 
 export interface EstadoEnvios {

@@ -303,6 +303,11 @@ const TRAZOS = {
       <path d="M3 12h4l2.5-6 4 13L16 12h5" />
     </>
   ),
+  visitas: (
+    <>
+      <path d="M5 20V11M12 20V5M19 20v-7" />
+    </>
+  ),
   cobros: (
     <>
       <rect x="2.5" y="6" width="19" height="12" rx="2.5" />
@@ -612,6 +617,12 @@ export function PanelLayout() {
           icono: 'actividad',
           grupo: 'panel.grupoPlataforma',
           enBarra: true,
+        },
+        {
+          to: '/panel/admin/visitas',
+          clave: 'panel.visitas',
+          icono: 'visitas',
+          grupo: 'panel.grupoPlataforma',
         },
       ]
     : [
