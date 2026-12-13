@@ -14,7 +14,7 @@ test('alta paso a paso con borrador', async ({ page }) => {
   await expect(page.getByRole('alert').first()).toBeVisible()
   await expect(page.getByRole('progressbar', { name: /paso 1 de 4/i })).toBeVisible()
 
-  await page.getByLabel(/nombre del negocio/i).fill('Peluquería Prueba E2E')
+  await page.getByLabel(/nombre de tu negocio/i).fill('Peluquería Prueba E2E')
   await page.getByRole('button', { name: /siguiente/i }).click()
   await expect(page.getByRole('progressbar', { name: /paso 2 de 4/i })).toBeVisible()
 
@@ -25,7 +25,7 @@ test('alta paso a paso con borrador', async ({ page }) => {
   // Recargar: el borrador vuelve, en el paso 1, con lo escrito.
   await page.reload()
   await expect(page.getByText(/hemos recuperado/i)).toBeVisible()
-  await expect(page.getByLabel(/nombre del negocio/i)).toHaveValue('Peluquería Prueba E2E')
+  await expect(page.getByLabel(/nombre de tu negocio/i)).toHaveValue('Peluquería Prueba E2E')
   await page.getByRole('button', { name: /siguiente/i }).click()
   await expect(page.getByLabel(/calle/i)).toHaveValue('Calle Mayor 1')
   await page.getByRole('button', { name: /siguiente/i }).click()
@@ -48,5 +48,5 @@ test('alta paso a paso con borrador', async ({ page }) => {
     .first()
     .click()
   await page.getByRole('button', { name: /empezar de cero/i }).click()
-  await expect(page.getByLabel(/nombre del negocio/i)).toHaveValue('')
+  await expect(page.getByLabel(/nombre de tu negocio/i)).toHaveValue('')
 })
