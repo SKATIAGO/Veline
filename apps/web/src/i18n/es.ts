@@ -56,7 +56,7 @@ export const es = {
 
   // ── Aviso de cookies ──────────────────────────────────────
   'cookies.aviso':
-    'Usamos una única cookie, la que mantiene tu sesión abierta en el panel. No hay cookies de publicidad ni de seguimiento.',
+    'Solo usamos una cookie, la de tu sesión en el panel. Nada de publicidad ni de seguimiento.',
   'cookies.masDetalle': 'Más detalle',
   'cookies.entendido': 'Entendido',
 
@@ -1031,8 +1031,7 @@ export const es = {
   'home.entradilla':
     'Gestiona tus reservas, clientes y recordatorios desde un solo lugar. Una forma más sencilla de organizar tu negocio de belleza.',
   'home.preBadge': 'Pre-lanzamiento · Gratis',
-  'home.preIntro':
-    'Tu próxima herramienta favorita empieza aquí. Estamos en pre-lanzamiento: úsala gratis, con 200 mensajes al mes incluidos, y cuéntanos qué mejorarías.',
+  'home.preIntro': 'Úsala gratis, con 200 mensajes al mes incluidos, y cuéntanos qué mejorarías.',
   'home.verPanel': 'Ver el panel',
   'home.pruebaDias': 'Prelanzamiento gratuito · 200 mensajes al mes incluidos',
   'home.videoAlt': 'Vista previa del panel de Veline',

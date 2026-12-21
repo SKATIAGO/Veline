@@ -1,6 +1,7 @@
-import { useEffect } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { CATEGORIES } from '@veline/shared'
-import { ButtonLink } from '../components/ui'
+import { ButtonLink, cx } from '../components/ui'
 import { Reveal } from '../components/Reveal'
 import { DoorMotif, Filete, Glow, SectorMarquee } from '../components/Ornaments'
 import { DESTACADOS, ESLOGAN, ESLOGAN_NEGOCIO } from '../content/negocio'
@@ -78,6 +79,26 @@ const ICONOS = [
 
 export function Landing() {
   const { t, idioma } = useIdioma()
+  const botonHero = useRef<HTMLSpanElement>(null)
+  const [botonFijo, setBotonFijo] = useState(false)
+
+  /* En el móvil, al bajar y dejar atrás el botón de arriba, otro igual se
+     queda fijo abajo. Se esconde al llegar al pie, para no tapar sus enlaces. */
+  useEffect(() => {
+    const decidir = () => {
+      const arriba = botonHero.current?.getBoundingClientRect().bottom ?? 1
+      const alFinal =
+        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 320
+      setBotonFijo(arriba < 0 && !alFinal)
+    }
+    decidir()
+    window.addEventListener('scroll', decidir, { passive: true })
+    window.addEventListener('resize', decidir)
+    return () => {
+      window.removeEventListener('scroll', decidir)
+      window.removeEventListener('resize', decidir)
+    }
+  }, [])
 
   useEffect(() => {
     medir('portada')
@@ -139,15 +160,17 @@ export function Landing() {
               className="rise flex flex-wrap items-center gap-3"
               style={{ animationDelay: '240ms' }}
             >
-              <ButtonLink
-                to="/alta"
-                variant="accent"
-                size="lg"
-                className="sheen"
-                onClick={() => medir('boton_prueba')}
-              >
-                {t('home.empezarGratis', { n: PRUEBA_DIAS })}
-              </ButtonLink>
+              <span ref={botonHero} className="inline-flex">
+                <ButtonLink
+                  to="/alta"
+                  variant="accent"
+                  size="lg"
+                  className="sheen"
+                  onClick={() => medir('boton_prueba')}
+                >
+                  {t('home.empezarGratis', { n: PRUEBA_DIAS })}
+                </ButtonLink>
+              </span>
               <a
                 href="#como-funciona"
                 className="inline-flex min-h-12 items-center px-2 text-body font-semibold text-ondark hover:underline"
@@ -261,6 +284,31 @@ export function Landing() {
           </div>
         </div>
       </section>
+
+      {/* El botón fijo del móvil. Va encima del aviso de cookies si está
+          puesto, no debajo (ver AvisoCookies). */}
+      {createPortal(
+        <div
+          aria-hidden={!botonFijo}
+          className={cx(
+            'fixed inset-x-0 z-cabecera border-t border-line-strong bg-cream/95 px-4 py-3 backdrop-blur transition-transform duration-300 lg:hidden',
+            botonFijo ? 'translate-y-0' : 'pointer-events-none translate-y-full',
+          )}
+          style={{ bottom: 'var(--aviso-cookies, 0px)' }}
+        >
+          <ButtonLink
+            to="/alta"
+            variant="accent"
+            size="lg"
+            block
+            className={botonFijo ? undefined : 'invisible'}
+            onClick={() => medir('boton_prueba')}
+          >
+            {t('home.empezarGratis', { n: PRUEBA_DIAS })}
+          </ButtonLink>
+        </div>,
+        document.body,
+      )}
     </>
   )
 }

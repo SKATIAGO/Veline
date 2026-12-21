@@ -57,7 +57,7 @@ export const en: Record<keyof typeof es, string> = {
 
   // ── Cookie notice ─────────────────────────────────────────
   'cookies.aviso':
-    'We use a single cookie: the one that keeps you logged in to the dashboard. No advertising or tracking cookies.',
+    'We only use one cookie, for your dashboard session. No advertising or tracking.',
   'cookies.masDetalle': 'More detail',
   'cookies.entendido': 'Got it',
 
@@ -1033,7 +1033,7 @@ export const en: Record<keyof typeof es, string> = {
     'Manage your bookings, clients and reminders from one place. A simpler way to organise your beauty business.',
   'home.preBadge': 'Pre-launch · Free',
   'home.preIntro':
-    'Your next favourite tool starts here. We are in pre-launch: use it for free, with 200 messages a month included, and tell us what you would improve.',
+    'Use it for free, with 200 messages a month included, and tell us what you would improve.',
   'home.verPanel': 'See the dashboard',
   'home.pruebaDias': 'Free pre-launch · 200 messages a month included',
   'home.videoAlt': 'A preview of the Veline dashboard',
