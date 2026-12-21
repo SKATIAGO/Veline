@@ -2131,6 +2131,8 @@ export const en: Record<keyof typeof es, string> = {
   'agenda.hoyNadaPista': 'Add one or wait for bookings to come in.',
   'home.empezarGratis': 'Try Veline for free',
   'home.verComoFunciona': 'See how it works',
+  'home.cierreTitulo': 'Start today, it takes a minute',
+  'home.cierreTexto': 'It’s free during the pre-launch and 200 messages a month are included.',
   'home.tresCosas': 'Three things that change from day one',
   'home.precioBoton': 'See the launch pricing',
   'home.ventaja1': '€0',

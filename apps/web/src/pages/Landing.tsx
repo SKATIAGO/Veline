@@ -80,15 +80,15 @@ const ICONOS = [
 export function Landing() {
   const { t, idioma } = useIdioma()
   const botonHero = useRef<HTMLSpanElement>(null)
+  const cierre = useRef<HTMLElement>(null)
   const [botonFijo, setBotonFijo] = useState(false)
 
   /* En el móvil, al bajar y dejar atrás el botón de arriba, otro igual se
-     queda fijo abajo. Se esconde al llegar al pie, para no tapar sus enlaces. */
+     queda fijo abajo. Se esconde al llegar al cierre, que ya trae el suyo. */
   useEffect(() => {
     const decidir = () => {
       const arriba = botonHero.current?.getBoundingClientRect().bottom ?? 1
-      const alFinal =
-        window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 320
+      const alFinal = (cierre.current?.getBoundingClientRect().top ?? Infinity) < window.innerHeight
       setBotonFijo(arriba < 0 && !alFinal)
     }
     decidir()
@@ -282,6 +282,34 @@ export function Landing() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* CIERRE: para quien llega hasta abajo, otro botón. */}
+      <section ref={cierre} className="relative overflow-hidden bg-ink">
+        <Glow
+          className="top-[-200px] left-1/2 -translate-x-1/2"
+          color="rgba(205,174,116,.16)"
+          size={640}
+        />
+        <div className="relative mx-auto max-w-[720px] px-6 py-20 text-center lg:py-24">
+          <Reveal>
+            <h2 className="mb-4 text-heading font-semibold text-cream sm:text-display-sm">
+              {t('home.cierreTitulo')}
+            </h2>
+            <p className="mb-8 text-lead leading-relaxed text-ondark-muted-2">
+              {t('home.cierreTexto')}
+            </p>
+            <ButtonLink
+              to="/alta"
+              variant="accent"
+              size="lg"
+              className="sheen"
+              onClick={() => medir('boton_prueba')}
+            >
+              {t('home.empezarGratis', { n: PRUEBA_DIAS })}
+            </ButtonLink>
+          </Reveal>
         </div>
       </section>
 

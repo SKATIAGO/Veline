@@ -2125,6 +2125,9 @@ export const es = {
   'agenda.hoyNadaPista': 'Apunta una o espera a que reserven.',
   'home.empezarGratis': 'Prueba Veline gratis',
   'home.verComoFunciona': 'Ver cómo funciona',
+  'home.cierreTitulo': 'Empieza hoy, te lleva un minuto',
+  'home.cierreTexto':
+    'Es gratis durante el pre-lanzamiento y tienes 200 mensajes al mes incluidos.',
   'home.tresCosas': 'Tres cosas que cambian desde el primer día',
   'home.precioBoton': 'Ver los precios del lanzamiento',
   'home.ventaja1': '0 €',
