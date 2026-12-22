@@ -1028,9 +1028,9 @@ export const en: Record<keyof typeof es, string> = {
 
   // ── Home ──────────────────────────────────────────────────
   'home.eslogan': 'Where every appointment finds its place',
-  'home.esloganNegocio': 'Your business deserves a calendar that works with you',
+  'home.esloganNegocio': 'Your diary, your clients and your accounts in one place',
   'home.entradilla':
-    'Manage your bookings, clients and reminders from one place. A simpler way to organise your beauty business.',
+    'Note down each client’s hair-dye mix, see who came and how much you’ve earned this week, with no spreadsheets.',
   'home.preBadge': 'Pre-launch · Free',
   'home.preIntro':
     'Use it for free, with 200 messages a month included, and tell us what you would improve.',
@@ -1099,7 +1099,7 @@ export const en: Record<keyof typeof es, string> = {
   'home.verPlanes': 'See plans and pricing',
 
   // The browser tab and what shows up in Google.
-  'meta.titulo': 'Veline — Your business deserves a calendar that works with you',
+  'meta.titulo': 'Veline — Your diary, your clients and your accounts in one place',
   'meta.descripcion':
     'Round-the-clock bookings, automatic reminders and one place for customers, staff and figures. No technical know-how, no commission on bookings.',
 

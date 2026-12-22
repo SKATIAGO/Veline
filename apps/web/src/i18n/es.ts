@@ -1027,9 +1027,9 @@ export const es = {
 
   // ── Portada ───────────────────────────────────────────────
   'home.eslogan': 'Donde cada cita encuentra su lugar',
-  'home.esloganNegocio': 'Tu negocio merece una agenda que trabaje contigo',
+  'home.esloganNegocio': 'Tu agenda, tus clientas y tus cuentas en un solo sitio',
   'home.entradilla':
-    'Gestiona tus reservas, clientes y recordatorios desde un solo lugar. Una forma más sencilla de organizar tu negocio de belleza.',
+    'Apunta la mezcla de tinte de cada clienta, sabe quién vino y cuánto has facturado esta semana, sin hojas de cálculo.',
   'home.preBadge': 'Pre-lanzamiento · Gratis',
   'home.preIntro': 'Úsala gratis, con 200 mensajes al mes incluidos, y cuéntanos qué mejorarías.',
   'home.verPanel': 'Ver el panel',
@@ -1098,7 +1098,7 @@ export const es = {
   'home.verPlanes': 'Ver planes y precios',
 
   // La pestaña del navegador y lo que sale en Google.
-  'meta.titulo': 'Veline — Tu negocio merece una agenda que trabaje contigo',
+  'meta.titulo': 'Veline — Tu agenda, tus clientas y tus cuentas en un solo sitio',
   'meta.descripcion':
     'Reservas 24/7, recordatorios automáticos y gestión de clientes, empleados y métricas para tu negocio. Sin conocimientos técnicos y sin comisiones por reserva.',
 
